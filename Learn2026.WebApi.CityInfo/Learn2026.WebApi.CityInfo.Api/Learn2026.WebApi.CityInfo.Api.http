@@ -1,0 +1,6 @@
+@Learn2026.WebApi.CityInfo.Api_HostAddress = http://localhost:5139
+
+GET {{Learn2026.WebApi.CityInfo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
